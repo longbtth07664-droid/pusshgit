@@ -32,7 +32,7 @@ class SinhvienServiceTest {
     }
     @Test
     public void KHl_bien11(){
-        SinhVien svmoi = new SinhVien("sv1","long",19,9,1,"IT");
+        SinhVien svmoi = new SinhVien("sv1","long",19,11,1,"IT");
         assertThrows(IllegalArgumentException.class,() -> service.suasv(svmoi));
     }
 
